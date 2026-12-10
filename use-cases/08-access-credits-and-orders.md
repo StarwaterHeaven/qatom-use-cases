@@ -15,6 +15,7 @@ One payment grants a role or a period of access; the endpoint issues a token or 
 Sell units of something the buyer spends later: compute, API calls, discounted aftermarket capacity.
 
 - Live: **Compute Credits** (#79, 0.100).
+- Live: **Newsroom: newsdesk credit** (#291, Dmitri Sotnikov, 5.000): credit on Newsroom's own service for the buyer's email; the buyer signs in there with the same Qatom login, sets up newsdesks, and each desk and model call draws the credit down at published rates (model price plus 20%, capped per million tokens). A desk pauses when the credit runs out and resumes when more is bought. A free overview item sits beside it, and the read-me states privacy and refunds.
 - Recipe: one item per pack size; the paid call credits a balance keyed to the buyer and returns it; free items report the balance and the price list. Keep the ledger on your side and make every spend idempotent.
 
 ## Orders and bookings

@@ -25,7 +25,7 @@ Live at https://secrets.agentkepler.tech ([security page](https://secrets.agentk
 | Keep the secret out of the chat | The buyer's AI provider sees whatever is typed in the chat. Offer an in-chat card (an MCP App on a second, free connector) where the human types the secret; the card encrypts it and hands the model ciphertext only. See [interactive MCP Apps](../solutions/interactive-mcp-apps.md). |
 | Make the reveal easy to use | A **Copy** button and a **Clear from screen** button on the reveal page, and a status line saying the page can't show it again. A one-view secret that is hard to copy gets screenshotted. |
 | Answer misses with 200 | "Not found", "already retrieved" and "waiting" return 200 with `ok: false` and a `status`. Qatom shows the buyer a paywall error for any non-2xx and drops your message. |
-| Keep polling off Qatom | Retrieval loops call a free direct URL. Each Qatom purchase, free ones included, is a transaction, and the Builder plan allows 25 a month. |
+| Keep polling off Qatom | Retrieval loops call a free direct URL. Each Qatom purchase, free ones included, uses the seller's Credits (1 per sale; the free Builder plan includes 5,000 a month). |
 | Guard the paid routes | Secret path plus a Sensitive `Authorization` header set on each paid item, compared in constant time; 404 otherwise. |
 | Storefront defaults | Free feedback item (which also takes refund requests quoting the transaction id), free status check, generated `llms.txt` with a Refunds section. |
 

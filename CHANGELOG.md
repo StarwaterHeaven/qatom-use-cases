@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.9 — 10 December 2026
+
+A review of every recipe against the platform as it stands on 10 Dec 2026 (the live Qatom MCP tool list, the public catalog of 138 items, the current API) and the latest demos.
+
+- New `use-cases/13`: **batch payments in one cart**, every unit on its own line. Live example: the SANDSphere tyre consignment demo (#242–#245, real money, fictitious tyres): a free "what is due" URL, one cart per payer, one approval, one call per line carrying the tyre id, duplicates refused and flagged. How each party gets paid, and the watch-outs seen on 3–4 Nov (25 lines per cart; failed lines not charged; ~0.4 s per line).
+- New `use-cases/14`: **commission and revenue-share runs**. Live example: Commission Rail for SenderoCloud (#274–#283, live 6–7 Dec 2026): statement checked against the advisor's expected lines, disputed lines held back, the month paid as one cart split at source (one item per line type and payee), chargebacks as linked lines, a renewal trigger (built, not yet deployed). How each party gets paid.
+- `solutions/interactive-mcp-apps`: new **item apps** section. A featured item's in-chat card, designed as data (`offer`, `delivered`, `failed`; blocks; bindings; a sandboxed `html` block) with the dashboard designer or `account_app` / `account_define_app`, drawn by Qatom on the seller's own MCP server (Qatom is working on showing MCP apps without the buyer adding another connector); what the 20 Nov probe proved, and the ISS and Harcourt prototypes. The separate free server stays the pattern for views beyond a purchase.
+- `00-start-here`: Credits and the current plans, the seller's own server from Pro, carts, `guest_checkout_result`, the master MCP URL without `/mcp`.
+- `05`: ISS video now 0.250; the in-chat player as an item app.
+- `06`: answer with the PDF itself (Qatom keeps it and gives a 24-hour download link) or with your own signed link.
+- `08`: Newsroom newsdesk credit (#291) as a live credits example.
+- `09`: managed seller agents on Max and above; how a platform running agents for many sellers is paid.
+- `10`: polling advice in Credits instead of the old 25-transactions limit.
+- READMEs (en, es) and the skill: recipes 13 and 14, item apps, Tejido beside Donate-on-Pack, updated facts, docs at docs.qatom.ai, catalog date 10 Dec 2026.
+
 ## 1.8 — 26 October 2026
 
 - New `use-cases/12`: **giving by QR**, donations and cause-linked gifts from a code on a pack, poster or receipt. Live example: Donate-on-Pack, Glacier Fresh x WaterAid Canada (#219–#222, live demo, real payments). How a gift completes (the page creates a gift reference and opens a Qatom checkout with it; Qatom calls the endpoint with the transaction id; the endpoint verifies and records once; the page flips to thank-you), the recipe, and two watch-outs seen on 26 Oct: require the page's reference in every gift item's schema (a direct purchase without one paid and wasn't delivered, and Qatom returned the payment), launch-test delivery with a real gift, not only "no header is refused"; and accept a trailing segment on the endpoint path (Qatom called `/qatom/dispatch/1` for an endpoint of `/qatom/dispatch`).

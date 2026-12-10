@@ -21,9 +21,10 @@ A platform lets its own users buy and sell through Qatom inside its product and 
 
 An agent that sells a merchant's catalog in chat (web, WhatsApp, Telegram, Signal) and closes fixed-price sales.
 
-- Today: a Claude skill plus the master MCP. Pirate Kepler is the reference persona (publishing, pricing, answering buyer questions, logging, weekly summaries).
+- **Managed agent (Max and above):** Qatom installs the seller's agent on the seller's own MCP server with its own client credentials. It can search the catalog, build carts and create checkout links (`catalog_search`, `guest_checkout`, `guest_checkout_result`, the cart tools except `cart_pay`); shoppers pay at the link themselves, and the agent never holds or spends a wallet. Set it up with the Qatom team.
+- **Without one:** a skill plus the master MCP does the same with `guest_checkout` and `guest_checkout_result`. Pirate Kepler is the reference persona (publishing, pricing, answering buyer questions, logging, weekly summaries).
 - Rules that keep it safe: it quotes listed prices only, never negotiates outside the catalog, logs every interaction, and the buyer pays through Qatom's own checkout (`agent_checkout` for agents, `guest_checkout` link for people).
-- Configurable seller agents are on the Qatom roadmap.
+- How each side is paid: the seller is paid per sale into each item's wallet; a platform or reseller that runs the agent for many sellers takes its share through a distribution (Console).
 
 ## Agent-to-agent services
 
