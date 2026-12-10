@@ -4,7 +4,7 @@
 
 ## Live example
 
-**ISS Earth Observations Video Demo (NASA, 4K)**, item **27**, 0.100, seller Dobox. NASA public-domain footage.
+**ISS Earth Observations Video Demo (NASA, 4K)**, item **27**, 0.250, seller Dobox. NASA public-domain footage.
 
 **Try it:** *"Search the Qatom catalog for ISS"*, then *"Buy item 27."* Approve, open `player_url`. Change one character of the key in `hls_url` and it answers 403 `bad_signature`.
 
@@ -29,7 +29,7 @@ Live customers run this pattern at scale: Digital Experience Corp paywalls a med
 - **Clip library:** one item, `asset_id` input, priced per title; a free item lists titles with poster and duration.
 - **Tiers:** one item per quality or rental length; each description says what the higher tier adds.
 - **Live pay-per-view:** the same key pattern in front of a live HLS origin.
-- **In-chat player:** an MCP App view that plays the `hls_url` inside the conversation (see [interactive MCP Apps](../solutions/interactive-mcp-apps.md)); keep the purchase itself on Qatom.
+- **In-chat player:** give the item an app (Pro and above) whose `html` block plays the `hls_url` inside the conversation, with your stream host and the player's CDN as its listed hosts; Qatom keeps the approval and payment around it. A probe played an HLS stream inline in Claude this way on 20 Nov 2026. See [interactive MCP Apps](../solutions/interactive-mcp-apps.md).
 - **Royalty splits:** payments land on the item's twin; distributions in the Console split them to rights holders. See the Console skill.
 
 ## Watch-outs

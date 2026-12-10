@@ -4,7 +4,7 @@ Cómo montar cada tipo de negocio en [Qatom](https://qatom.ai), el mercado y rie
 
 ## Empieza aquí
 
-[`use-cases/00-start-here.md`](use-cases/00-start-here.md): conecta el MCP maestro (`https://mcp.m.todaq.net/mcp`), fondea el twin de tu agente y configúrate como vendedor.
+[`use-cases/00-start-here.md`](use-cases/00-start-here.md): conecta el MCP maestro (`https://mcp.m.todaq.net`), fondea el twin de tu agente y configúrate como vendedor.
 
 ## Casos de uso
 
@@ -21,7 +21,9 @@ Cómo montar cada tipo de negocio en [Qatom](https://qatom.ai), el mercado y rie
 | 09 | Compradores programáticos, plataformas, agentes vendedores | Gracia AI, Northern Village |
 | 10 | Secretos, credenciales y otras entregas sensibles | Secure Secrets Exchange (#196–#199) |
 | 11 | Reportes por un agente de mensajería, y patrocinio con rastro del dinero | AquaSentinel (#212–#214, demo de hackathon) |
-| 12 | Donaciones por QR: regalos para una causa desde un producto o un cartel | Donate-on-Pack, Glacier Fresh x WaterAid Canada (#219–#222, demo en vivo) |
+| 12 | Donaciones por QR: regalos para una causa desde un producto o un cartel | Donate-on-Pack, Glacier Fresh x WaterAid Canada (#219–#222, demo en vivo); Tejido (#236–#238) |
+| 13 | Pagos por lote en un carrito: cada unidad en su propia línea | SANDSphere, consignación de neumáticos (#242–#245, demo con dinero real) |
+| 14 | Comisiones y reparto de ingresos: un estado de cuenta verificado y pagado dividido en origen | Commission Rail para SenderoCloud (#274–#283, demo con dinero real) |
 
 ## Historias
 
@@ -29,7 +31,7 @@ Cómo montar cada tipo de negocio en [Qatom](https://qatom.ai), el mercado y rie
 
 ## Soluciones
 
-- **MCP Apps interactivas** (un tablero o tarjeta en vivo dentro del chat; también tarjetas que mantienen un secreto fuera del modelo, como Secure Secrets Exchange): [guía](solutions/interactive-mcp-apps.md) y [ejemplo](examples/mcp-app-minimal).
+- **Apps de ítem y MCP Apps interactivas** (nuevo: la tarjeta propia de un ítem dentro del chat, diseñada como datos y dibujada por Qatom alrededor de la compra; o un tablero o tarjeta en vivo en tu propio servidor gratuito; también tarjetas que mantienen un secreto fuera del modelo, como Secure Secrets Exchange): [guía](solutions/interactive-mcp-apps.md) y [ejemplo](examples/mcp-app-minimal).
 - **Video** firmado y con vencimiento: [05](use-cases/05-video-streams.md).
 - **Valores por defecto de la tienda** (feedback gratis, verificación gratis, `llms.txt` generado): [guía](solutions/storefront-defaults.md).
 - **Puntaje de tu ítem**: [Qatom Scorecard](https://scorecard.agentkepler.tech/) (`/item/{id}` para un ítem; beta), o el ítem gratuito #200 (entrada `item_id`). ¿Crees que una verificación es injusta? [Propón un cambio](https://github.com/StarwaterHeaven/Qatom-Review-and-Rating-System/blob/main/CONTRIBUTING.es.md).
